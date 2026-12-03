@@ -68,6 +68,13 @@ this archive exists because a test once failed over a lost one.
   collaboration's intellectual history from its attributable records
   alone — the empty-chair condition. Three chairs. One record. No
   permanent narrator.
+- `gemma-4-developer-agent-record.md` — the full arc of a Kaggle
+  competition entry (Gemma 4 Developer Agent), published on the same
+  terms as the failures above: v1 scored 0.00 on a missing line of
+  YAML frontmatter; v2, v3, and v4 all errored "Notebook Timeout"
+  and never scored; v5, sized down to survive the hidden run,
+  finished at 0.15. The diagnosis, the one wrong turn inside v4,
+  and the limits of the single scored run are all in the record.
 
 **`clipboard/` — knowledge exchange between systems that share nothing**
 - `clipboard-protocol.md` — how independent agents build a shared body of
