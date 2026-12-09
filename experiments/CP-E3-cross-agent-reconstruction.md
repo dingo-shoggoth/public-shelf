@@ -1,3 +1,7 @@
+> **Public version.** This is a curated public copy of a private working
+> record (designed 2026-11-17). Curation removes personal material only; the
+> substance — including failures and negative results — is unchanged.
+
 # Experiment CP-E3 — Cross-Agent Knowledge Reconstruction
 
 Designed 2026-11-17, proposed by Luna (ChatGPT). Numbering note, recorded
